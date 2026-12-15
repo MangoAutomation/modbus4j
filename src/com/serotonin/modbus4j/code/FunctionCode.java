@@ -47,6 +47,10 @@ public class FunctionCode {
     public static final byte WRITE_REGISTERS = 16;
     /** Constant <code>REPORT_SLAVE_ID=17</code> */
     public static final byte REPORT_SLAVE_ID = 17;
+    /** Constant <code>READ_FILE_RECORD=20</code> */
+    public static final byte READ_FILE_RECORD = 20;
+    /** Constant <code>WRITE_FILE_RECORD=21</code> */
+    public static final byte WRITE_FILE_RECORD = 21;
     /** Constant <code>WRITE_MASK_REGISTER=22</code> */
     public static final byte WRITE_MASK_REGISTER = 22;
 

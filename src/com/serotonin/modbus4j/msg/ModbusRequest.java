@@ -69,6 +69,10 @@ abstract public class ModbusRequest extends ModbusMessage {
             request = new WriteRegistersRequest(slaveId);
         else if (functionCode == FunctionCode.REPORT_SLAVE_ID)
             request = new ReportSlaveIdRequest(slaveId);
+        else if (functionCode == FunctionCode.READ_FILE_RECORD)
+            request = new ReadFileRecordRequest(slaveId);
+        else if (functionCode == FunctionCode.WRITE_FILE_RECORD)
+            request = new WriteFileRecordRequest(slaveId);
         // else if (functionCode == FunctionCode.WRITE_MASK_REGISTER)
         // request = new WriteMaskRegisterRequest(slaveId);
         else
