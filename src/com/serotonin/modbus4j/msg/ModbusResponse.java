@@ -77,6 +77,10 @@ abstract public class ModbusResponse extends ModbusMessage {
             response = new WriteRegistersResponse(slaveId);
         else if (functionCode == FunctionCode.REPORT_SLAVE_ID)
             response = new ReportSlaveIdResponse(slaveId);
+        else if (functionCode == FunctionCode.READ_FILE_RECORD)
+            response = new ReadFileRecordResponse(slaveId);
+        else if (functionCode == FunctionCode.WRITE_FILE_RECORD)
+            response = new WriteFileRecordResponse(slaveId);
         else if (functionCode == FunctionCode.WRITE_MASK_REGISTER)
             response = new WriteMaskRegisterResponse(slaveId);
         else
